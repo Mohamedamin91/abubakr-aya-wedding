@@ -210,11 +210,7 @@
   }
 
   .attire{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:10px;
     margin-bottom:18px;
-    align-items:stretch;
   }
   .attire figure{
     margin:0;
@@ -225,9 +221,10 @@
   }
   .attire img{
     width:100%;
-    height:300px;
+    height:auto;
+    max-height:360px;
     object-fit:cover;
-    object-position:center 30%;
+    object-position:center 20%;
     display:block;
   }
 
@@ -473,7 +470,7 @@
   <div class="envelope">
     <div class="seal">♥</div>
     <h1>أبوبكر &amp; آية</h1>
-    <p>بطاقة دعوة خاصة حفل زفاف </p>
+    <p>بطاقة دعوة خاصة لحفل الزفاف</p>
     <label class="open-btn" id="openInvite" for="openGate">افتح الدعوة ✉️</label>
 
     <div class="countdown cover" id="countdownCover" aria-live="polite">
@@ -516,11 +513,8 @@
     <div class="badge reveal d3"><span>حفل زفاف</span></div>
 
     <div class="attire reveal d3">
-      <figure class="groom">
-        <img src="sudanese-groom-jirtig.png" alt="">
-      </figure>
-      <figure class="bride">
-        <img src="sudanese-bride-jirtig.png" alt="">
+      <figure class="couple-photo">
+        <img src="couple-wedding.png" alt="أبوبكر وآية">
       </figure>
     </div>
 
